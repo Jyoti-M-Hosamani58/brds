@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F2EAE0]">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-[#9B8EC7] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Certifications</h1>
+  <p class="text-xl max-w-3xl mx-auto">
+    Recognized and valued certificates to boost your career prospects
+  </p>
+</section>
+
+<!-- CERTIFICATION TYPES -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="container mx-auto px-4">
+
+    <h2 class="text-3xl font-bold text-[#9B8EC7] text-center mb-12">
+      Types of Certifications
+    </h2>
+
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <!-- CARD -->
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl">
+        <div class="bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] w-20 h-20 rounded-lg flex items-center justify-center mb-4 text-white text-3xl">
+          🏆
+        </div>
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Government Approved Certificate</h3>
+        <p class="text-gray-700 mb-4">
+          All our certificates are government-approved and recognized nationwide.
+        </p>
+        <ul class="space-y-2 text-gray-600">
+          <li>✓ Valid nationwide</li>
+          <li>✓ Recognized by employers</li>
+          <li>✓ Verified credentials</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl">
+        <div class="bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] w-20 h-20 rounded-lg flex items-center justify-center mb-4 text-white text-3xl">
+          🛡️
+        </div>
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Industry Certifications</h3>
+        <p class="text-gray-700 mb-4">
+          Industry-recognized certifications that boost your resume.
+        </p>
+        <ul class="space-y-2 text-gray-600">
+          <li>✓ Adobe Certified</li>
+          <li>✓ Tally Certified</li>
+          <li>✓ Google Certified</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl">
+        <div class="bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] w-20 h-20 rounded-lg flex items-center justify-center mb-4 text-white text-3xl">
+          📄
+        </div>
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Course Completion</h3>
+        <p class="text-gray-700 mb-4">
+          Detailed certificate showcasing your skills and achievements.
+        </p>
+        <ul class="space-y-2 text-gray-600">
+          <li>✓ Skill assessment</li>
+          <li>✓ Detailed curriculum</li>
+          <li>✓ Digital & physical copy</li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl">
+        <div class="bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] w-20 h-20 rounded-lg flex items-center justify-center mb-4 text-white text-3xl">
+          ✔
+        </div>
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Online Verification</h3>
+        <p class="text-gray-700 mb-4">
+          Certificates can be verified online using unique IDs.
+        </p>
+        <ul class="space-y-2 text-gray-600">
+          <li>✓ Instant verification</li>
+          <li>✓ QR code enabled</li>
+          <li>✓ Fraud prevention</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE CERTIFICATES -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4 text-center">
+
+    <h2 class="text-3xl font-bold text-[#9B8EC7] mb-4">Sample Certificates</h2>
+    <p class="text-gray-600 mb-12">Preview of certificates issued after completion</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- CERTIFICATE -->
+      <div class="border-4 border-[#9B8EC7] rounded-xl p-6 bg-gradient-to-br from-[#F2EAE0] to-white shadow">
+
+        <div class="mb-4">
+          <div class="bg-[#9B8EC7] w-14 h-14 mx-auto rounded-full flex items-center justify-center text-white text-xl">
+            🏆
+          </div>
+          <h3 class="text-lg font-bold text-[#9B8EC7] mt-2">Excellence Institute</h3>
+          <p class="text-sm text-gray-500">Certificate of Achievement</p>
+        </div>
+
+        <p class="text-sm text-gray-600">This is to certify that</p>
+        <p class="font-bold text-lg">Sample Student</p>
+        <p class="text-sm text-gray-600">has completed</p>
+        <p class="text-[#9B8EC7] font-semibold">Full Stack Web Development</p>
+
+        <div class="mt-4 border-t pt-2 text-sm text-gray-500">
+          Date: Jan 15, 2026 <br>
+          ID: EI/WD/2026/12345
+        </div>
+
+      </div>
+
+      <!-- duplicate for others -->
+      <div class="border-4 border-[#9B8EC7] rounded-xl p-6 bg-gradient-to-br from-[#F2EAE0] to-white shadow">
+        <p class="font-bold text-[#9B8EC7]">Graphic Design Certificate</p>
+        <p>Advanced Graphic Design</p>
+      </div>
+
+      <div class="border-4 border-[#9B8EC7] rounded-xl p-6 bg-gradient-to-br from-[#F2EAE0] to-white shadow">
+        <p class="font-bold text-[#9B8EC7]">Tally Certificate</p>
+        <p>Tally with GST</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-16 bg-[#B4D3D9] text-center">
+
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-10">
+    Certificate Features
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto px-4">
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">Unique Certificate ID</h3>
+      <p class="text-gray-600">Each certificate has unique ID</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">QR Verification</h3>
+      <p class="text-gray-600">Scan and verify instantly</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">Lifetime Validity</h3>
+      <p class="text-gray-600">Valid forever</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-[#9B8EC7] text-white text-center">
+
+  <h2 class="text-3xl font-bold mb-4">Verify Your Certificate</h2>
+  <p class="mb-6">Check authenticity using our portal</p>
+
+  <a href="/verification"
+     class="bg-white text-[#9B8EC7] px-6 py-3 rounded-lg hover:bg-[#B4D3D9]">
+    Verify Certificate
+  </a>
+
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>

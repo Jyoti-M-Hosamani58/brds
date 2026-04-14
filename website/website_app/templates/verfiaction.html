@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate Verification</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F2EAE0]">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-[#9B8EC7] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Certificate Verification</h1>
+  <p class="text-xl max-w-3xl mx-auto">
+    Verify the authenticity of certificates issued by Excellence Institute
+  </p>
+</section>
+
+<!-- FORM -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="max-w-2xl mx-auto bg-white p-8 rounded-xl shadow text-center">
+
+    <div class="mb-6">
+      <div class="bg-[#9B8EC7] w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+        🛡️
+      </div>
+      <h2 class="text-2xl font-bold text-[#9B8EC7]">Verify Certificate</h2>
+      <p class="text-gray-600">Enter Certificate ID or Roll Number</p>
+    </div>
+
+    <input id="certificateId" type="text" placeholder="Certificate ID"
+      class="w-full border p-3 mb-4 rounded-lg">
+
+    <p class="text-gray-500">OR</p>
+
+    <input id="rollNumber" type="text" placeholder="Roll Number"
+      class="w-full border p-3 mt-4 mb-4 rounded-lg">
+
+    <button onclick="verifyCertificate()"
+      class="w-full bg-[#9B8EC7] text-white py-3 rounded-lg hover:bg-[#BDA6CE]">
+      Verify Certificate
+    </button>
+
+  </div>
+
+  <!-- RESULT -->
+  <div id="result" class="max-w-2xl mx-auto mt-8 hidden"></div>
+
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="py-16 bg-white text-center">
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-10">
+    How Verification Works
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto px-4">
+
+    <div class="bg-white p-6 shadow rounded">
+      <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full text-white flex items-center justify-center mb-3">1</div>
+      <h3 class="font-bold text-[#9B8EC7]">Enter Details</h3>
+      <p class="text-gray-600">Enter Certificate ID or Roll Number</p>
+    </div>
+
+    <div class="bg-white p-6 shadow rounded">
+      <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full text-white flex items-center justify-center mb-3">2</div>
+      <h3 class="font-bold text-[#9B8EC7]">System Check</h3>
+      <p class="text-gray-600">System verifies data</p>
+    </div>
+
+    <div class="bg-white p-6 shadow rounded">
+      <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full text-white flex items-center justify-center mb-3">3</div>
+      <h3 class="font-bold text-[#9B8EC7]">Get Results</h3>
+      <p class="text-gray-600">Instant verification result</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- DEMO NOTE -->
+<section class="py-12 bg-[#B4D3D9] text-center">
+  <p class="text-gray-700">
+    <b>Demo:</b> Use ID containing "12345" or Roll "2026"
+  </p>
+</section>
+
+{% include 'footer.html' %}
+
+<!-- JS LOGIC -->
+<script>
+function verifyCertificate() {
+  let certId = document.getElementById("certificateId").value;
+  let roll = document.getElementById("rollNumber").value;
+  let resultDiv = document.getElementById("result");
+
+  resultDiv.classList.remove("hidden");
+
+  if (certId.includes("12345") || roll.includes("2026")) {
+
+    resultDiv.innerHTML = `
+      <div class="bg-green-100 border-2 border-green-500 p-6 rounded-xl text-center">
+        <h2 class="text-2xl font-bold text-green-600 mb-4">✔ Verified</h2>
+        <p><b>Name:</b> John Doe</p>
+        <p><b>Course:</b> Full Stack Web Development</p>
+        <p><b>Certificate ID:</b> ${certId || "EI/WD/2026/12345"}</p>
+        <p><b>Roll:</b> ${roll || "EI2026001"}</p>
+        <p><b>Date:</b> Jan 15, 2026</p>
+        <p><b>Grade:</b> A+</p>
+      </div>
+    `;
+
+  } else {
+
+    resultDiv.innerHTML = `
+      <div class="bg-red-100 border-2 border-red-500 p-6 rounded-xl text-center">
+        <h2 class="text-2xl font-bold text-red-600 mb-2">❌ Not Found</h2>
+        <p>Certificate not found</p>
+      </div>
+    `;
+  }
+}
+</script>
+
+</body>
+</html>

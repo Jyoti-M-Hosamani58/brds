@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+    {% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Excellence Institute</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F2EAE0]">
+
+{% include 'header.html' %}
+
+<!-- HERO (IMAGE ONLY) -->
+<section class="relative w-full h-screen overflow-hidden">
+
+  <img src="/static/images/hero1.jpeg"
+       class="absolute w-full h-full object-contain transition-opacity duration-1000 opacity-100"
+       id="slide1">
+
+  <img src="/static/images/hero2.jpeg"
+       class="absolute w-full h-full object-contain transition-opacity duration-1000 opacity-0"
+       id="slide2">
+
+</section>
+
+<!-- HERO TEXT (MOVED BELOW EXACTLY LIKE YOU ASKED) -->
+<section class="py-16 bg-[#9B8EC7] text-white text-center">
+  <h1 class="text-4xl md:text-6xl font-bold mb-4">Our Achievers</h1>
+  <p class="text-xl md:text-2xl mb-8">Meet Our Successful Students</p>
+
+  <a href="/course/"
+     class="bg-white text-[#9B8EC7] px-6 py-3 rounded-lg hover:bg-[#B4D3D9] hover:text-white transition">
+    Explore Courses
+  </a>
+</section>
+
+<!-- ABOUT (UNCHANGED STRUCTURE) -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-[#9B8EC7] mb-4">
+        About Excellence Institute
+      </h2>
+
+      <p class="text-gray-700 mb-4">
+        Excellence Institute is a premier educational institution providing quality education.
+      </p>
+
+      <p class="text-gray-700 mb-4">
+        We offer courses in Web Development, Graphic Design, and more.
+      </p>
+
+      <div class="grid grid-cols-2 gap-4 mt-6">
+        <div class="bg-[#B4D3D9] p-4 rounded-lg text-center">
+          <p class="text-2xl font-bold text-gray-800">50K+</p>
+          <p class="text-gray-700">Students Trained</p>
+        </div>
+
+        <div class="bg-[#BDA6CE] p-4 rounded-lg text-center">
+          <p class="text-2xl font-bold text-gray-800">95%</p>
+          <p class="text-gray-700">Placement Rate</p>
+        </div>
+      </div>
+
+      <a href="/about"
+         class="mt-6 inline-block bg-[#9B8EC7] text-white px-6 py-2 rounded-lg hover:bg-[#BDA6CE]">
+        Learn More
+      </a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1758413350815-7b06dbbfb9a7"
+         class="rounded-lg shadow-xl w-full h-[400px] object-cover"/>
+  </div>
+</section>
+
+<!-- COURSES (STRUCTURE SAME) -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="container mx-auto px-4 text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-[#9B8EC7] mb-4">
+      Our Popular Courses
+    </h2>
+  </div>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
+    <div class="bg-white rounded-lg shadow hover:shadow-xl">
+      <img src="https://images.unsplash.com/photo-1505304451-3b3b85a91afe"
+           class="w-full h-48 object-cover">
+
+      <div class="p-4">
+        <h3 class="text-xl font-bold text-[#9B8EC7]">Computer Basics</h3>
+        <p class="text-sm text-gray-600">Learn fundamental skills</p>
+
+        <div class="flex justify-between mt-3">
+          <span class="text-sm">3 Months</span>
+          <button class="bg-[#B4D3D9] px-3 py-1 rounded hover:bg-[#9B8EC7] hover:text-white">
+            Enroll Now
+          </button>
+        </div>
+      </div>
+    </div>
+
+     <div class="bg-white rounded-lg shadow hover:shadow-xl">
+    <img src="https://bnmiindia.com/uploads/course_with_sub/material/1/M-1001_logo.png" class="w-full h-48 object-cover">
+
+    <div class="p-4">
+      <h3 class="text-xl font-bold text-[#9B8EC7]">
+        Advance Diploma in Computer Application
+      </h3>
+      <p class="text-sm text-gray-600">
+        Learn advanced computer skills including programming and office tools.
+      </p>
+
+      <div class="flex justify-between mt-3">
+        <span class="text-sm">1 Year</span>
+        <button class="bg-[#B4D3D9] px-3 py-1 rounded hover:bg-[#9B8EC7] hover:text-white">
+          Enroll Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COURSE 2 -->
+  <div class="bg-white rounded-lg shadow hover:shadow-xl">
+    <img src="https://bnmiindia.com/uploads/course_with_sub/material/1/M-1001_logo.png" class="w-full h-48 object-cover">
+
+    <div class="p-4">
+      <h3 class="text-xl font-bold text-[#9B8EC7]">
+        Certificate in Numerology
+      </h3>
+      <p class="text-sm text-gray-600">
+        Learn the science of numbers and their influence on life and future.
+      </p>
+
+      <div class="flex justify-between mt-3">
+        <span class="text-sm">6 Months</span>
+        <button class="bg-[#B4D3D9] px-3 py-1 rounded hover:bg-[#9B8EC7] hover:text-white">
+          Enroll Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COURSE 3 -->
+  <div class="bg-white rounded-lg shadow hover:shadow-xl">
+    <img src="https://bnmiindia.com/uploads/course/material/22/S-121_logo.jpeg" class="w-full h-48 object-cover">
+
+    <div class="p-4">
+      <h3 class="text-xl font-bold text-[#9B8EC7]">
+        Diploma in Barbering & Make-Up
+      </h3>
+      <p class="text-sm text-gray-600">
+        Professional training in grooming, hairstyling, and make-up techniques.
+      </p>
+
+      <div class="flex justify-between mt-3">
+        <span class="text-sm">12 Months</span>
+        <button class="bg-[#B4D3D9] px-3 py-1 rounded hover:bg-[#9B8EC7] hover:text-white">
+          Enroll Now
+        </button>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ACHIEVERS (UNCHANGED) -->
+<section class="py-16 bg-white text-center">
+  <h2 class="text-3xl md:text-4xl font-bold text-[#9B8EC7] mb-4">
+    Our Star Achievers
+  </h2>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
+
+  <!-- ACHIEVER 1 -->
+  <div class="bg-white rounded shadow hover:shadow-xl">
+    <img src="{% static 'images/topper1.jpeg' %}"
+         class="w-full h-64 object-cover">
+
+    <div class="p-4">
+      <h3 class="font-bold text-[#9B8EC7]">Priya Sharma</h3>
+      <p class="text-sm text-gray-600">Placed at TCS</p>
+      <p class="text-xs text-gray-500 mt-1">
+        Completed ADCA and secured job in top IT company.
+      </p>
+    </div>
+  </div>
+
+  <!-- ACHIEVER 2 -->
+  <div class="bg-white rounded shadow hover:shadow-xl">
+    <img src="{% static 'images/topper2.jpeg' %}"
+         class="w-full h-64 object-cover">
+
+    <div class="p-4">
+      <h3 class="font-bold text-[#9B8EC7]">Rahul Verma</h3>
+      <p class="text-sm text-gray-600">Professional Barber</p>
+      <p class="text-xs text-gray-500 mt-1">
+        Started own salon after completing barbering course.
+      </p>
+    </div>
+  </div>
+
+  <!-- ACHIEVER 3 -->
+  <div class="bg-white rounded shadow hover:shadow-xl">
+    <img src="{% static 'images/topper3.jpeg' %}"
+         class="w-full h-64 object-cover">
+
+    <div class="p-4">
+      <h3 class="font-bold text-[#9B8EC7]">Sneha Patil</h3>
+      <p class="text-sm text-gray-600">Make-Up Artist</p>
+      <p class="text-xs text-gray-500 mt-1">
+        Became freelance artist working in weddings & events.
+      </p>
+    </div>
+  </div>
+
+  <!-- ACHIEVER 4 -->
+  <div class="bg-white rounded shadow hover:shadow-xl">
+    <img src="{% static 'images/topper4.jpeg' %}"
+         class="w-full h-64 object-cover">
+
+    <div class="p-4">
+      <h3 class="font-bold text-[#9B8EC7]">Amit Kulkarni</h3>
+      <p class="text-sm text-gray-600">Tailoring Business</p>
+      <p class="text-xs text-gray-500 mt-1">
+        Opened own tailoring shop after completing training.
+      </p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<!-- ✅ COMMITTEE (NEW, EXACT SAME STYLE AS CARDS) -->
+<section class="py-16 bg-[#F2EAE0] text-center">
+  <h2 class="text-3xl md:text-4xl font-bold text-[#9B8EC7] mb-4">
+    Committee Members
+  </h2>
+
+  <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 px-4">
+
+  {% for member in members %}
+  <div class="bg-white rounded-2xl shadow-md hover:shadow-2xl transition duration-300 overflow-hidden group">
+
+    <!-- IMAGE -->
+    <div class="relative">
+      <img src="{{ member.photo.url }}"
+           class="w-full h-64 object-cover transition duration-500 group-hover:scale-105">
+
+      <!-- OVERLAY -->
+      <div class="absolute inset-0 bg-gradient-to-t from-[#9B8EC7]/80 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="p-5 text-center">
+
+      <h3 class="text-lg font-bold text-[#9B8EC7] group-hover:text-[#BDA6CE] transition">
+        {{ member.name }}
+      </h3>
+
+      <p class="text-gray-500 text-sm mt-1">
+        {{ member.designation }}
+      </p>
+
+      <!-- DECORATIVE LINE -->
+      <div class="w-10 h-1 bg-[#B4D3D9] mx-auto mt-3 rounded-full"></div>
+
+    </div>
+
+  </div>
+  {% endfor %}
+
+</div>
+  </div>
+</section>
+
+<!-- CTA (UNCHANGED STYLE) -->
+<section class="py-16 bg-[#9B8EC7] text-white text-center">
+  <h2 class="text-3xl md:text-4xl font-bold mb-4">
+    Ready to Start Your Journey?
+  </h2>
+
+  <div class="flex gap-4 justify-center">
+    <a href="/contact/"
+       class="bg-white text-[#9B8EC7] px-6 py-3 rounded-lg">
+      Contact Us
+    </a>
+
+    <a href="/course/"
+       class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-[#9B8EC7]">
+      Browse Courses
+    </a>
+  </div>
+</section>
+
+<!-- SLIDER SCRIPT -->
+<script>
+let current = 1;
+
+setInterval(() => {
+  const slide1 = document.getElementById("slide1");
+  const slide2 = document.getElementById("slide2");
+
+  if (current === 1) {
+    slide1.classList.remove("opacity-100");
+    slide1.classList.add("opacity-0");
+
+    slide2.classList.remove("opacity-0");
+    slide2.classList.add("opacity-100");
+
+    current = 2;
+  } else {
+    slide2.classList.remove("opacity-100");
+    slide2.classList.add("opacity-0");
+
+    slide1.classList.remove("opacity-0");
+    slide1.classList.add("opacity-100");
+
+    current = 1;
+  }
+
+}, 10000); // 10 seconds
+</script>
+
+
+{% include 'footer.html' %}
+
+</body>
+</html>
+
+<style>
+.slide {
+  object-fit: cover;
+  object-position: center;
+}
+</style>

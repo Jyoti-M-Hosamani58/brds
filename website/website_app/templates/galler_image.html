@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Excellence Institute</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-gradient-to-r from-[#9B8EC7] to-[#7C6AB5] text-white py-20 text-center">
+  <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Image Gallery</h1>
+  <p class="text-lg md:text-xl max-w-3xl mx-auto text-blue-100">
+    Explore our campus, facilities, events, and student activities
+  </p>
+</section>
+
+<!-- GALLERY -->
+<section class="py-20 bg-blue-50">
+  <div class="container mx-auto px-4">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- CARD -->
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition duration-300">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1758270705518-b61b40527e76"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+
+          <!-- OVERLAY -->
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Interactive Classroom Sessions</h3>
+              <p class="text-sm text-white/80">Classroom</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Repeat cards -->
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1766297247924-6638d54e7c89"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Modern Computer Labs</h3>
+              <p class="text-sm">Facilities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1761781342506-821be95168c5"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Graduation Ceremony 2026</h3>
+              <p class="text-sm">Events</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1600903308878-bf5e554ab841"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Campus Building</h3>
+              <p class="text-sm">Infrastructure</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1758413350815-7b06dbbfb9a7"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Modern Learning Environment</h3>
+              <p class="text-sm">Classroom</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1773921403832-aaeba299e510"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Student Success Celebration</h3>
+              <p class="text-sm">Events</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1761123044903-1671e0edc3f6"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Web Development Workshop</h3>
+              <p class="text-sm">Workshops</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1512645592367-97ba8a9d4035"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Graphic Design Lab</h3>
+              <p class="text-sm">Facilities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+        <div class="relative overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1505304451-3b3b85a91afe"
+               class="w-full h-64 object-cover transition duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end">
+            <div class="p-4 text-white">
+              <h3 class="font-bold text-lg">Programming Training</h3>
+              <p class="text-sm">Workshops</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses - Excellence Institute</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+{% include 'header.html' %}
+
+<!-- PAGE HEADER -->
+<section class="bg-[#9B8EC7] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Courses</h1>
+  <p class="text-xl max-w-3xl mx-auto">
+    Industry-relevant courses designed to enhance your skills and boost your career
+  </p>
+</section>
+
+<!-- COURSES GRID -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="container mx-auto px-4">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- COURSE CARD -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1505304451-3b3b85a91afe" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Computer Basics</h3>
+          <p class="text-gray-600 mb-4">
+            Learn fundamental computer skills including MS Office, Internet, Email, and troubleshooting.
+          </p>
+
+          <p class="text-gray-700 mb-2">⏱ Duration: 3 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Government Certified</p>
+
+          <ul class="text-sm text-gray-600 mb-4 list-disc list-inside">
+            <li>Windows Basics</li>
+            <li>MS Word</li>
+            <li>MS Excel</li>
+          </ul>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded hover:bg-[#BDA6CE]">
+              Enroll Now
+            </button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded hover:bg-[#9B8EC7] hover:text-white">
+              Details
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TALLY -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1768839721141-78c26aa60f8e" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Tally with GST</h3>
+          <p class="text-gray-600 mb-4">
+            Master accounting, GST, inventory, and financial reporting.
+          </p>
+          <p class="text-gray-700 mb-2">⏱ 2 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Tally Certified</p>
+
+          <ul class="text-sm text-gray-600 mb-4 list-disc list-inside">
+            <li>Accounting Basics</li>
+            <li>Tally ERP</li>
+            <li>GST</li>
+          </ul>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded">Enroll</button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEB -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1761123044903-1671e0edc3f6" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Web Development</h3>
+          <p class="text-gray-600 mb-4">
+            Full-stack development using HTML, CSS, JS, React, Node.
+          </p>
+          <p class="text-gray-700 mb-2">⏱ 6 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Industry Recognized</p>
+
+          <ul class="text-sm text-gray-600 mb-4 list-disc list-inside">
+            <li>HTML & CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+          </ul>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded">Enroll</button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRAPHIC DESIGN -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1512645592367-97ba8a9d4035" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Graphic Design</h3>
+          <p class="text-gray-600 mb-4">Learn Photoshop, Illustrator & design tools.</p>
+          <p class="text-gray-700 mb-2">⏱ 4 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Adobe Certified</p>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded">Enroll</button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIGITAL MARKETING -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1505304451-3b3b85a91afe" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Digital Marketing</h3>
+          <p class="text-gray-600 mb-4">SEO, Social Media, Content Marketing.</p>
+          <p class="text-gray-700 mb-2">⏱ 3 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Google Certified</p>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded">Enroll</button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded">Details</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- PYTHON -->
+      <div class="bg-white rounded-lg shadow hover:shadow-xl flex flex-col">
+        <img src="https://images.unsplash.com/photo-1761123044903-1671e0edc3f6" class="h-48 w-full object-cover">
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="text-2xl font-bold text-[#9B8EC7] mb-3">Python Programming</h3>
+          <p class="text-gray-600 mb-4">Learn Python, Django & Data Analysis.</p>
+          <p class="text-gray-700 mb-2">⏱ 4 Months</p>
+          <p class="text-gray-700 mb-4">🏆 Industry Recognized</p>
+
+          <div class="flex gap-2 mt-auto">
+            <button class="flex-1 bg-[#9B8EC7] text-white py-2 rounded">Enroll</button>
+            <button class="flex-1 border border-[#9B8EC7] text-[#9B8EC7] py-2 rounded">Details</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-16 bg-[#B4D3D9] text-center">
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-4">
+    Not Sure Which Course to Choose?
+  </h2>
+
+  <p class="text-gray-700 mb-6">
+    Our counselors will guide you to the best course.
+  </p>
+
+  <button class="bg-[#9B8EC7] text-white px-6 py-3 rounded hover:bg-[#BDA6CE]">
+    Talk to Counselor
+  </button>
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>

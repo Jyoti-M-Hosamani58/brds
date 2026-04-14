@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Excellence Institute</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F2EAE0]">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-gradient-to-r from-[#9B8EC7] to-[#7C6AB5] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
+  <p class="text-xl max-w-3xl mx-auto text-white/90">
+    Get in touch with us for any queries, admissions, or course information
+  </p>
+</section>
+
+<!-- CONTACT INFO -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="container mx-auto px-4">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+
+      <div class="bg-white p-6 rounded shadow text-center">
+        <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full flex items-center justify-center text-white">📞</div>
+        <h3 class="font-bold text-[#9B8EC7] mt-3">Phone</h3>
+        <p class="text-sm text-gray-600">+91 98765 43210</p>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow text-center">
+        <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full flex items-center justify-center text-white">✉️</div>
+        <h3 class="font-bold text-[#9B8EC7] mt-3">Email</h3>
+        <p class="text-sm text-gray-600">info@excellenceinstitute.edu</p>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow text-center">
+        <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full flex items-center justify-center text-white">📍</div>
+        <h3 class="font-bold text-[#9B8EC7] mt-3">Address</h3>
+        <p class="text-sm text-gray-600">Knowledge City</p>
+      </div>
+
+      <div class="bg-white p-6 rounded shadow text-center">
+        <div class="bg-[#9B8EC7] w-12 h-12 mx-auto rounded-full flex items-center justify-center text-white">⏰</div>
+        <h3 class="font-bold text-[#9B8EC7] mt-3">Working Hours</h3>
+        <p class="text-sm text-gray-600">Mon - Sat: 9AM - 6PM</p>
+      </div>
+
+    </div>
+
+    <!-- FORM + MAP -->
+    <div class="grid lg:grid-cols-2 gap-8">
+
+      {% if messages %}
+  {% for message in messages %}
+
+  <!-- BACKDROP -->
+  <div id="popupWrapper"
+       class="fixed inset-0 bg-black/40 flex items-center justify-center z-50">
+
+    <!-- POPUP BOX -->
+    <div class="bg-white rounded-2xl shadow-2xl p-8 text-center w-[90%] max-w-md animate-fadeIn">
+
+      <!-- ICON -->
+      <div class="w-16 h-16 mx-auto mb-4 bg-[#9B8EC7] text-white rounded-full flex items-center justify-center text-3xl">
+        ✔
+      </div>
+
+      <!-- MESSAGE -->
+      <h2 class="text-xl font-bold text-[#9B8EC7] mb-2">
+        Success
+      </h2>
+
+      <p class="text-gray-600 mb-6">
+        {{ message }}
+      </p>
+
+      <!-- BUTTON -->
+      <button onclick="closePopup()"
+              class="bg-[#9B8EC7] text-white px-6 py-2 rounded-lg hover:bg-[#BDA6CE] transition">
+        OK
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    function closePopup() {
+      document.getElementById('popupWrapper').style.display = 'none';
+    }
+
+    // Auto close after 3 sec
+    setTimeout(() => {
+      const popup = document.getElementById('popupWrapper');
+      if (popup) popup.style.display = 'none';
+    }, 3000);
+  </script>
+
+  {% endfor %}
+{% endif %}
+
+      <!-- FORM -->
+      <div class="bg-white p-8 rounded-xl shadow-md hover:shadow-xl transition">
+        <h2 class="text-2xl font-bold text-[#9B8EC7] mb-6">Send us a Message</h2>
+
+        <form method="POST">
+          {% csrf_token %}
+
+          <input type="text" name="name" placeholder="Full Name"
+            class="w-full border p-3 mb-4 rounded-lg focus:ring-2 focus:ring-[#9B8EC7] outline-none">
+
+          <input type="email" name="email" placeholder="Email"
+            class="w-full border p-3 mb-4 rounded-lg focus:ring-2 focus:ring-[#9B8EC7] outline-none">
+
+          <input type="text" name="phone" placeholder="Phone"
+            class="w-full border p-3 mb-4 rounded-lg focus:ring-2 focus:ring-[#9B8EC7] outline-none">
+
+          <input type="text" name="subject" placeholder="Subject"
+            class="w-full border p-3 mb-4 rounded-lg focus:ring-2 focus:ring-[#9B8EC7] outline-none">
+
+          <textarea name="message" rows="5" placeholder="Message"
+            class="w-full border p-3 mb-4 rounded-lg focus:ring-2 focus:ring-[#9B8EC7] outline-none"></textarea>
+
+          <button class="w-full bg-[#9B8EC7] text-white py-3 rounded-xl shadow hover:bg-[#BDA6CE] transition">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- MAP -->
+      <div class="rounded-xl overflow-hidden shadow h-[500px]">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18..."
+          class="w-full h-full border-0"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- BRANCHES -->
+<section class="py-16 bg-white text-center">
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-10">Our Branch Locations</h2>
+
+  <div class="grid md:grid-cols-3 gap-6 px-4 max-w-6xl mx-auto">
+
+    <div class="bg-[#F2EAE0] p-6 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-bold text-[#9B8EC7]">Central Branch</h3>
+      <p>Knowledge City</p>
+      <p>+91 98765 43210</p>
+    </div>
+
+    <div class="bg-[#F2EAE0] p-6 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-bold text-[#9B8EC7]">North Branch</h3>
+      <p>Tech Park</p>
+      <p>+91 98765 43211</p>
+    </div>
+
+    <div class="bg-[#F2EAE0] p-6 rounded-xl shadow hover:shadow-xl transition">
+      <h3 class="font-bold text-[#9B8EC7]">South Branch</h3>
+      <p>Education Hub</p>
+      <p>+91 98765 43212</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-16 bg-[#F2EAE0]">
+  <div class="max-w-3xl mx-auto px-4">
+
+    <h2 class="text-3xl font-bold text-[#9B8EC7] text-center mb-8">
+      Frequently Asked Questions
+    </h2>
+
+    <div class="space-y-4">
+
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-[#9B8EC7]">Admission requirements?</h3>
+        <p>Basic knowledge is optional.</p>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-[#9B8EC7]">Placement assistance?</h3>
+        <p>Yes, 95% placement rate.</p>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-[#9B8EC7]">Certificates valid?</h3>
+        <p>Yes, industry recognized.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>

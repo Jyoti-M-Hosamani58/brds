@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Institutes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F2EAE0]">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-[#9B8EC7] text-white py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">
+    Our Top Performing Institutes
+  </h1>
+  <p class="text-xl max-w-3xl mx-auto">
+    Leading branches recognized for excellence in education and outstanding student achievements
+  </p>
+</section>
+
+<!-- STATS -->
+<section class="py-16 bg-[#F2EAE0] text-center">
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-10">
+    Network-Wide Achievements
+  </h2>
+
+  <div class="grid md:grid-cols-4 gap-6 max-w-5xl mx-auto px-4">
+
+    <div class="p-6 bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] rounded-xl shadow">
+      <p class="text-3xl font-bold text-white">6+</p>
+      <p class="text-white">Branches</p>
+    </div>
+
+    <div class="p-6 bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] rounded-xl shadow">
+      <p class="text-3xl font-bold text-white">20K+</p>
+      <p class="text-white">Annual Enrollment</p>
+    </div>
+
+    <div class="p-6 bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] rounded-xl shadow">
+      <p class="text-3xl font-bold text-white">96%</p>
+      <p class="text-white">Placement Rate</p>
+    </div>
+
+    <div class="p-6 bg-gradient-to-br from-[#B4D3D9] to-[#BDA6CE] rounded-xl shadow">
+      <p class="text-3xl font-bold text-white">50+</p>
+      <p class="text-white">Awards Won</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- INSTITUTES -->
+<section class="py-16 bg-white">
+  <div class="container mx-auto px-4">
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- CARD -->
+      <div class="bg-white shadow rounded-xl p-6 hover:shadow-xl transition">
+
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-2">
+          Excellence Institute - Central Branch
+        </h3>
+
+        <p class="text-gray-600 mb-4">📍 Knowledge City, State</p>
+
+        <!-- STATS -->
+        <div class="grid grid-cols-3 gap-3 mb-4">
+
+          <div class="bg-[#B4D3D9] p-3 rounded text-center">
+            <p class="font-bold">5000+</p>
+            <p class="text-xs">Students</p>
+          </div>
+
+          <div class="bg-[#BDA6CE] p-3 rounded text-center">
+            <p class="font-bold">98%</p>
+            <p class="text-xs">Placement</p>
+          </div>
+
+          <div class="bg-[#B4D3D9] p-3 rounded text-center">
+            <p class="font-bold">4.9/5</p>
+            <p class="text-xs">Rating</p>
+          </div>
+
+        </div>
+
+        <!-- ACHIEVEMENTS -->
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li>✓ 5000+ students enrolled annually</li>
+          <li>✓ 98% placement rate</li>
+          <li>✓ Best Institute Award 2025</li>
+          <li>✓ 50+ company partnerships</li>
+        </ul>
+
+      </div>
+
+      <!-- COPY SAME BLOCK FOR OTHER INSTITUTES -->
+
+      <div class="bg-white shadow rounded-xl p-6 hover:shadow-xl transition">
+        <h3 class="text-2xl font-bold text-[#9B8EC7] mb-2">
+          Excellence Institute - North Zone
+        </h3>
+        <p class="text-gray-600 mb-4">📍 Tech Park, State</p>
+
+        <div class="grid grid-cols-3 gap-3 mb-4">
+          <div class="bg-[#B4D3D9] p-3 rounded text-center">
+            <p class="font-bold">3500+</p>
+            <p class="text-xs">Students</p>
+          </div>
+          <div class="bg-[#BDA6CE] p-3 rounded text-center">
+            <p class="font-bold">95%</p>
+            <p class="text-xs">Placement</p>
+          </div>
+          <div class="bg-[#B4D3D9] p-3 rounded text-center">
+            <p class="font-bold">4.8/5</p>
+            <p class="text-xs">Rating</p>
+          </div>
+        </div>
+
+        <ul class="space-y-2 text-sm text-gray-600">
+          <li>✓ 3500+ students enrolled annually</li>
+          <li>✓ 95% placement rate</li>
+          <li>✓ Innovation Excellence Award 2024</li>
+          <li>✓ 40+ company partnerships</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CRITERIA -->
+<section class="py-16 bg-[#B4D3D9] text-center">
+  <h2 class="text-3xl font-bold text-[#9B8EC7] mb-10">
+    Selection Criteria
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto px-4">
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">Student Enrollment</h3>
+      <p class="text-gray-600">High enrollment and retention rates</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">Placement Success</h3>
+      <p class="text-gray-600">Top placement records</p>
+    </div>
+
+    <div class="bg-white p-6 rounded shadow">
+      <h3 class="font-bold text-[#9B8EC7]">Student Satisfaction</h3>
+      <p class="text-gray-600">High ratings and feedback</p>
+    </div>
+
+  </div>
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>

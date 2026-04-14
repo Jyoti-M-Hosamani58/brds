@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Gallery - Excellence Institute</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-blue-50">
+
+{% include 'header.html' %}
+
+<!-- HEADER -->
+<section class="bg-gradient-to-r from-[#9B8EC7] to-[#7C6AB5] text-white py-20 text-center">
+  <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Video Gallery</h1>
+  <p class="text-lg md:text-xl max-w-3xl mx-auto text-blue-100">
+    Watch videos showcasing our campus life, events, and student success stories
+  </p>
+</section>
+
+<!-- VIDEOS -->
+<section class="py-20 bg-blue-50">
+  <div class="container mx-auto px-4">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- VIDEO CARD -->
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+
+        <!-- THUMB -->
+        <div class="relative h-48 bg-cover bg-center"
+          style="background-image:url('https://images.unsplash.com/photo-1600903308878-bf5e554ab841')">
+
+          <!-- OVERLAY -->
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 transition flex items-center justify-center">
+
+            <!-- PLAY BUTTON -->
+            <div class="bg-white/90 group-hover:bg-blue-600 rounded-full p-4 transition transform group-hover:scale-110 shadow-lg">
+              ▶
+            </div>
+
+          </div>
+
+          <!-- DURATION -->
+          <div class="absolute bottom-2 right-2 bg-black/70 text-white px-2 py-1 rounded text-sm">
+            5:32
+          </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-blue-700 mb-2">Campus Tour 2026</h3>
+          <p class="text-gray-600 text-sm">
+            Take a virtual tour of our state-of-the-art campus facilities
+          </p>
+        </div>
+
+      </div>
+
+      <!-- COPY SAME STRUCTURE FOR ALL -->
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+        <div class="relative h-48 bg-cover bg-center"
+          style="background-image:url('https://images.unsplash.com/photo-1770922808954-fb01766b1571')">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 flex items-center justify-center">
+            <div class="bg-white/90 group-hover:bg-blue-600 rounded-full p-4 transition transform group-hover:scale-110">
+              ▶
+            </div>
+          </div>
+          <div class="absolute bottom-2 right-2 bg-black/70 text-white px-2 py-1 rounded text-sm">8:45</div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-blue-700">Student Testimonials</h3>
+          <p class="text-gray-600 text-sm">Hear from our successful students</p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition transform hover:-translate-y-1 cursor-pointer">
+        <div class="relative h-48 bg-cover bg-center"
+          style="background-image:url('https://images.unsplash.com/photo-1761781342506-821be95168c5')">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/60 flex items-center justify-center">
+            <div class="bg-white/90 group-hover:bg-blue-600 rounded-full p-4 transition transform group-hover:scale-110">
+              ▶
+            </div>
+          </div>
+          <div class="absolute bottom-2 right-2 bg-black/70 text-white px-2 py-1 rounded text-sm">12:18</div>
+        </div>
+        <div class="p-5">
+          <h3 class="text-lg font-bold text-blue-700">Graduation Ceremony</h3>
+          <p class="text-gray-600 text-sm">Memorable moments from graduation</p>
+        </div>
+      </div>
+
+      <!-- Add remaining videos similarly -->
+
+    </div>
+
+  </div>
+</section>
+
+<!-- NOTE -->
+<section class="py-16 bg-blue-100">
+  <div class="container mx-auto px-4 text-center">
+
+    <p class="text-gray-700 max-w-2xl mx-auto text-sm md:text-base">
+      <strong>Note:</strong> These are placeholder videos. In the actual implementation,
+      videos will be embedded from YouTube or Vimeo via admin panel.
+    </p>
+
+  </div>
+</section>
+
+{% include 'footer.html' %}
+
+</body>
+</html>
